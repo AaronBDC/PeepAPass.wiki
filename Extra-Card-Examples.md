@@ -1,0 +1,1 @@
+Uses resources in /res folder
